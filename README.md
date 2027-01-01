@@ -64,5 +64,150 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-WorldIP.io is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://worldip.io/
+WorldIP.io is an IP intelligence service operated by Tuxxin LLC (Orlando, Florida) that answers who owns an IP address: organization, ASN, RIR registry, CIDR ranges, reverse and forward DNS, and geolocation, plus VPN/proxy classification, trust scoring and live BGP routing events (MOAS conflicts, RPKI-invalid announcements, bogons, withdrawals). It offers a free keyless lookup, a bearer-token JSON REST API (v1, beta) under worldip.io/api/v1, and a documented remote MCP server at worldip.io/mcp.
+
+**Areas:** Company · IP Address Lookup · IP Intelligence · Geolocation · ASN · BGP · Reverse DNS · Network Security · MCP
+
+## WorldIP.io on APIs.io
+
+Everything profiled for WorldIP.io is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/worldip-io/](https://apis.io/providers/worldip-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [WorldIP API](https://apis.io/apis/worldip-io/worldip-api/) — JSON REST API (beta) over WorldIP IP intelligence: IPv4 and IPv6 profiles, ASN and organization ownership, ranges and prefixes, search, reverse/forward DNS,…
+- [WorldIP.io API](https://apis.io/apis/worldip-io/worldip-io-api/) — WorldIP.io API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-31); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetApiPulseRirResponse](https://apis.io/schemas/worldip-io/worldip-io-get-api-pulse-rir-response/)
+- [GetApiV1ExtLookupIpv4Response](https://apis.io/schemas/worldip-io/worldip-io-get-api-v1-ext-lookup-ipv4-response/)
+- [GetApiV1ExtRangeIpv4PrefixResponse](https://apis.io/schemas/worldip-io/worldip-io-get-api-v1-ext-range-ipv4-prefix-response/)
+- [GetApiV1ExtSearchResponse](https://apis.io/schemas/worldip-io/worldip-io-get-api-v1-ext-search-response/)
+- [GetApiV1PulseEventsResponse](https://apis.io/schemas/worldip-io/worldip-io-get-api-v1-pulse-events-response/)
+- [GetIpResponse](https://apis.io/schemas/worldip-io/worldip-io-get-ip-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Worldip Io Context](https://apis.io/jsonld/worldip-io/worldip-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [WorldIP.io API Rules](https://apis.io/rules/worldip-io/worldip-io-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [WorldIP.io Authentication](https://apis.io/security/worldip-io/worldip-io-authentication/)
+- [WorldIP.io Domain Security](https://apis.io/security/worldip-io/worldip-io-domain-security/)
+- [WorldIP.io Trust Center](https://apis.io/security/worldip-io/worldip-io-trust-center/)
+- [WorldIP.io Vulnerability Disclosure](https://apis.io/security/worldip-io/worldip-io-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [WorldIP.io Scopes](https://apis.io/scopes/worldip-io/worldip-io-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [WorldIP.io Plans Pricing](https://apis.io/plans/worldip-io/worldip-io-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [WorldIP.io Rate Limits](https://apis.io/rate-limits/worldip-io/worldip-io-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://worldip.io/)
+- [Documentation](https://worldip.io/developers)
+- [API reference](https://worldip.io/developers)
+- [Pricing](https://worldip.io/pricing)
+- [Support](https://worldip.io/contact)
+- [Blog](https://worldip.io/news)
+- [Security](https://worldip.io/security)
+- [Compliance](https://worldip.io/security)
+- [Terms of service](https://worldip.io/terms)
+- [Privacy policy](https://worldip.io/privacy)
+
+## API Evangelist rating
+
+**Kin Score 66.5** — strong · rubric 0.42.1 · scored 2026-12-31
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 62.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 42.4 |
+| Developer ergonomics | 44.2 |
+| Access clarity | 71.9 |
+
+**Agent readiness 27.8** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 45.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/worldip-io/](https://apis.io/providers/worldip-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for WorldIP.io: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/worldip-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
